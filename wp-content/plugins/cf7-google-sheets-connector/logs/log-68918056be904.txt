@@ -1,0 +1,1445 @@
+Log created at 2025-08-05 03:53:585 Tháng 8 2025 03:53:58 	 PHP 8.1.31Array
+(
+    [ERROR_MSG] => Auth, Invalid OAuth2 access token
+    [TRACE_STK] => #0 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/cf7-google-sheets-connector/includes/class-gs-service.php(534): CF7GSC_googlesheet->auth()
+#1 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): Gs_Connector_Service->cf7_save_to_google_sheets()
+#2 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#3 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(517): WP_Hook->do_action()
+#4 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(127): do_action()
+#5 [internal function]: WPCF7_Submission->{closure}()
+#6 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/l10n.php(147): call_user_func()
+#7 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(137): wpcf7_switch_locale()
+#8 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(35): WPCF7_Submission->proceed()
+#9 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/contact-form.php(1075): WPCF7_Submission::get_instance()
+#10 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/rest-api.php(365): WPCF7_ContactForm->submit()
+#11 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1292): WPCF7_REST_Controller->create_feedback()
+#12 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1125): WP_REST_Server->respond_to_request()
+#13 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(439): WP_REST_Server->dispatch()
+#14 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api.php(449): WP_REST_Server->serve_request()
+#15 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): rest_api_loaded()
+#16 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#17 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(565): WP_Hook->do_action()
+#18 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(418): do_action_ref_array()
+#19 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(813): WP->parse_request()
+#20 /home/smartschool/htdocs/smartschool.vn/wp-includes/functions.php(1336): WP->main()
+#21 /home/smartschool/htdocs/smartschool.vn/wp-blog-header.php(16): wp()
+#22 /home/smartschool/htdocs/smartschool.vn/index.php(17): require('...')
+#23 {main}
+)
+5 Tháng 8 2025 03:56:26 	 PHP 8.1.31Array
+(
+    [ERROR_MSG] => Auth, Invalid OAuth2 access token
+    [TRACE_STK] => #0 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/cf7-google-sheets-connector/includes/class-gs-service.php(534): CF7GSC_googlesheet->auth()
+#1 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): Gs_Connector_Service->cf7_save_to_google_sheets()
+#2 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#3 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(517): WP_Hook->do_action()
+#4 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(127): do_action()
+#5 [internal function]: WPCF7_Submission->{closure}()
+#6 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/l10n.php(147): call_user_func()
+#7 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(137): wpcf7_switch_locale()
+#8 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(35): WPCF7_Submission->proceed()
+#9 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/contact-form.php(1075): WPCF7_Submission::get_instance()
+#10 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/rest-api.php(365): WPCF7_ContactForm->submit()
+#11 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1292): WPCF7_REST_Controller->create_feedback()
+#12 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1125): WP_REST_Server->respond_to_request()
+#13 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(439): WP_REST_Server->dispatch()
+#14 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api.php(449): WP_REST_Server->serve_request()
+#15 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): rest_api_loaded()
+#16 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#17 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(565): WP_Hook->do_action()
+#18 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(418): do_action_ref_array()
+#19 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(813): WP->parse_request()
+#20 /home/smartschool/htdocs/smartschool.vn/wp-includes/functions.php(1336): WP->main()
+#21 /home/smartschool/htdocs/smartschool.vn/wp-blog-header.php(16): wp()
+#22 /home/smartschool/htdocs/smartschool.vn/index.php(17): require('...')
+#23 {main}
+)
+5 Tháng 8 2025 04:00:20 	 PHP 8.1.31Array
+(
+    [ERROR_MSG] => Auth, Invalid OAuth2 access token
+    [TRACE_STK] => #0 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/cf7-google-sheets-connector/includes/class-gs-service.php(534): CF7GSC_googlesheet->auth()
+#1 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): Gs_Connector_Service->cf7_save_to_google_sheets()
+#2 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#3 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(517): WP_Hook->do_action()
+#4 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(127): do_action()
+#5 [internal function]: WPCF7_Submission->{closure}()
+#6 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/l10n.php(147): call_user_func()
+#7 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(137): wpcf7_switch_locale()
+#8 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/submission.php(35): WPCF7_Submission->proceed()
+#9 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/contact-form.php(1075): WPCF7_Submission::get_instance()
+#10 /home/smartschool/htdocs/smartschool.vn/wp-content/plugins/contact-form-7/includes/rest-api.php(365): WPCF7_ContactForm->submit()
+#11 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1292): WPCF7_REST_Controller->create_feedback()
+#12 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(1125): WP_REST_Server->respond_to_request()
+#13 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api/class-wp-rest-server.php(439): WP_REST_Server->dispatch()
+#14 /home/smartschool/htdocs/smartschool.vn/wp-includes/rest-api.php(449): WP_REST_Server->serve_request()
+#15 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(324): rest_api_loaded()
+#16 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#17 /home/smartschool/htdocs/smartschool.vn/wp-includes/plugin.php(565): WP_Hook->do_action()
+#18 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(418): do_action_ref_array()
+#19 /home/smartschool/htdocs/smartschool.vn/wp-includes/class-wp.php(813): WP->parse_request()
+#20 /home/smartschool/htdocs/smartschool.vn/wp-includes/functions.php(1336): WP->main()
+#21 /home/smartschool/htdocs/smartschool.vn/wp-blog-header.php(16): wp()
+#22 /home/smartschool/htdocs/smartschool.vn/index.php(17): require('...')
+#23 {main}
+)
+5 Tháng 8 2025 04:01:45 	 PHP 8.1.31 	 Auth, Invalid OAuth2 access token 
+5 Tháng 8 2025 08:47:58 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "consumer": "projects/343006833383",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:47:58 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/343006833383",
+          "quota_location": "global",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}",
+          "service": "sheets.googleapis.com",
+          "quota_limit_value": "300"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:48:00 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:48:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "quota_location": "global"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:51:56 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_location": "global",
+          "service": "sheets.googleapis.com",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:51:59 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "consumer": "projects/343006833383",
+          "quota_location": "global",
+          "quota_unit": "1/min/{project}",
+          "quota_limit_value": "300",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+5 Tháng 8 2025 08:52:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "consumer": "projects/343006833383",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_location": "global",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+12 Tháng 8 2025 07:26:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}",
+          "service": "sheets.googleapis.com",
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_location": "global",
+          "quota_limit_value": "300"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+12 Tháng 8 2025 07:31:05 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 07:57:02 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_location": "global",
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 07:57:06 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_location": "global",
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_limit_value": "300",
+          "consumer": "projects/343006833383",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 07:58:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "quota_location": "global",
+          "quota_limit_value": "300",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 07:59:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "quota_unit": "1/min/{project}",
+          "quota_location": "global",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 08:00:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "consumer": "projects/343006833383",
+          "quota_limit_value": "300",
+          "quota_unit": "1/min/{project}",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_location": "global"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 08:00:05 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "consumer": "projects/343006833383",
+          "quota_limit_value": "300",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com",
+          "quota_unit": "1/min/{project}",
+          "quota_location": "global"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 08:05:18 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "60",
+          "quota_unit": "1/min/{project}/{user}",
+          "quota_location": "global",
+          "consumer": "projects/343006833383",
+          "quota_limit": "ReadRequestsPerMinutePerUser",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 08:05:18 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}/{user}",
+          "quota_location": "global",
+          "quota_limit": "ReadRequestsPerMinutePerUser",
+          "quota_limit_value": "60",
+          "consumer": "projects/343006833383",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+13 Tháng 8 2025 08:06:05 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_location": "global",
+          "quota_limit_value": "300"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:14:02 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_location": "global",
+          "quota_unit": "1/min/{project}",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit_value": "300",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:14:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "sheets.googleapis.com",
+          "quota_limit_value": "300",
+          "quota_unit": "1/min/{project}",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "consumer": "projects/343006833383",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_location": "global"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:15:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/343006833383",
+          "quota_limit_value": "300",
+          "quota_unit": "1/min/{project}",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_location": "global",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:15:05 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:17:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "consumer": "projects/343006833383",
+          "quota_location": "global",
+          "quota_limit_value": "300",
+          "quota_metric": "sheets.googleapis.com/read_requests"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+19 Tháng 8 2025 07:40:05 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "consumer": "projects/343006833383",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_location": "global",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 12:37:50 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "consumer": "projects/343006833383",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_location": "global",
+          "quota_limit_value": "300",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 13:34:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}",
+          "quota_location": "global",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 13:45:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_limit_value": "300",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "consumer": "projects/343006833383",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 13:50:56 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "quota_location": "global",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 13:50:56 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}",
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 14:20:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_unit": "1/min/{project}",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_limit_value": "300",
+          "service": "sheets.googleapis.com",
+          "quota_location": "global",
+          "consumer": "projects/343006833383"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 14:20:04 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_location": "global",
+          "consumer": "projects/343006833383",
+          "quota_unit": "1/min/{project}",
+          "quota_limit_value": "300",
+          "service": "sheets.googleapis.com",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_metric": "sheets.googleapis.com/read_requests"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+20 Tháng 8 2025 14:42:03 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "consumer": "projects/343006833383",
+          "quota_location": "global",
+          "service": "sheets.googleapis.com",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_limit_value": "300",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "quota_unit": "1/min/{project}"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+24 Tháng 8 2025 14:30:07 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_limit_value": "300",
+          "quota_location": "global",
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "service": "sheets.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
+24 Tháng 8 2025 14:31:58 	 PHP 8.1.31 	 {
+  "error": {
+    "code": 429,
+    "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+    "errors": [
+      {
+        "message": "Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute' of service 'sheets.googleapis.com' for consumer 'project_number:343006833383'.",
+        "domain": "global",
+        "reason": "rateLimitExceeded"
+      }
+    ],
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "RATE_LIMIT_EXCEEDED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "quota_location": "global",
+          "quota_limit": "ReadRequestsPerMinutePerProject",
+          "consumer": "projects/343006833383",
+          "quota_metric": "sheets.googleapis.com/read_requests",
+          "quota_unit": "1/min/{project}",
+          "service": "sheets.googleapis.com",
+          "quota_limit_value": "300"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Request a higher quota limit.",
+            "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+          }
+        ]
+      }
+    ]
+  }
+}
+ 
