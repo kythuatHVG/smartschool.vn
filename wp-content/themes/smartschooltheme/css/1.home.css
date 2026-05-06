@@ -1,0 +1,337 @@
+.row-title h2 {
+	font-size: 32px;
+}
+
+.hbox1-content label{
+	font-size: 20px;
+}
+.hbox1-content h2{
+	color: #FFB800;
+	font-size: 48px;
+	font-weight: 800;
+}
+.hbox1-content h3{
+	font-size: 32px;
+}
+.hbox1-content .desc ul{
+	list-style: none;
+	padding: 0;
+}
+.hbox1-content .desc ul li {
+	display: inline-flex;
+	margin-right: 15px;
+	align-items: center;
+}
+.hbox1-content .desc ul li::before{
+	content: "";
+	background-image: url(images/check-circle.png);
+	background-size: contain;
+	background-repeat: no-repeat;
+	margin-right: 10px;
+	width: 24px;
+	height: 24px;
+	display: inline-block;
+}
+.btn-hvg{
+	background-color: #EBAA00;
+	height: 46px;
+	font-size: 18px;
+	padding: 0 20px;
+	border-radius: 30px;
+	color: #fff;
+	transition: .3s all;
+}
+.btn-hvg-white{
+	border:1px solid #EBAA00;
+	height: 46px;
+	font-size: 18px;
+	padding: 0 20px;
+	border-radius: 30px;
+	color: #EBAA00;
+	display: inline-flex;
+	align-items: center;
+	background-color: #fff;
+	transition: .3s all;
+}
+.btn-hvg:hover{
+	background-color: #FFBD34 !important;
+	transform: scaleY(1.1);
+}
+.btn-hvg-white:hover{
+	transform: scaleY(1.1);
+	background-color: #EBAA00;
+	color: #fff;
+}
+.item-tk {
+  position: absolute;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: #fff;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+.item-tk .content-tk {
+  flex: 1;
+  padding-left: 12px;
+}
+.item-tk label {
+  font-size: 36px;
+  color: #074D93;
+  font-weight: 700;
+}
+.item-tk.item-tk1 {
+	left: -50px;
+	left: 100px;
+	bottom: 20%;
+	animation: bounce2 5s infinite;
+}
+.item-tk.item-tk2 {
+	right: 0;
+	bottom: 10%;
+	animation: bounce1 5s infinite;
+	transition: transform 0.2s ease;
+}
+ @keyframes bounce1 {
+    0% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-50px);
+    }
+    0% {
+      transform: translateY(0);
+    }
+}
+ @keyframes bounce2 {
+    0% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(50px);
+    }
+    0% {
+      transform: translateY(0);
+    }
+}
+/**/
+.dv-content h2.title {
+	font-size: 40px;
+	color: #004AB4;
+	font-weight: bold;
+}
+.item-dichvu {
+	padding: 40px 0;
+	border-radius: 20px;
+}
+.item-dichvu-le{
+	padding: 40px;
+	background-color: #E8F3FD;
+	padding-left: 40px;
+}
+.item-dichvu .desc{
+	color: #004AB4;
+	font-size: 18px;
+	line-height: 30px;
+}
+.item-dichvu .dv-banner img{
+	border-radius: 20px;
+	width: 100%;
+	display: block;
+}
+.item-dichvu .desc .btn{
+	background-color: #FFB800;
+}
+.item-dichvu:not(.item-dichvu-le) .btn{
+	background-color: #074D93;
+}
+.item-dichvu .desc ul{
+	list-style: none;
+	padding: 0;
+}
+.item-dichvu .desc ul li{
+	display: flex;
+	align-items: center;
+	margin-bottom: 15px;
+}
+.item-dichvu .desc ul li::before{
+	content: "";
+	background-image: url(images/checklist.png);
+	background-size: contain;
+	background-repeat: no-repeat;
+	margin-right: 10px;
+	width: 27px;
+	height: 27px;
+	display: inline-block;
+}
+/**/
+.row-title h2 {
+	color: #074D93;
+}
+.row-title .desc {
+	max-width: 1000px;
+	margin: 0 auto;
+	color: #1E61A4;
+}
+.item-gv {
+  box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.12);
+  border-radius: 20px;
+}
+.gv-banner {
+	background: linear-gradient(to right, #004D99, #C7E3FF, #FFFFFF);
+	border-radius: 20px;
+	position: relative;
+	display: flex;
+	/* justify-content: center; */
+	z-index: 1;
+	aspect-ratio: 1;
+}
+.gv-banner img.banner {
+	aspect-ratio: 1/1;
+	object-fit: contain;
+	object-position: bottom;
+}
+.gv-banner .gvlogo {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 80px;
+  text-align: center;
+}
+.gv-banner::before {
+	content: "";
+	width: 100%;
+	height: 100%;
+	display: block;
+	width: ;
+	position: absolute;
+	left: 0;
+	top: 0;
+	background-image: url(images/Ellipse.png);
+	background-repeat: no-repeat;
+	background-position: center;
+	z-index: -1;
+}
+.gv-content {
+  padding: 20px;
+  color: #004AB4;
+}
+.gv-content h3 {
+  color: #004AB4;
+  font-size: 20px;
+}
+
+
+div.swiper-button-next, 
+div.swiper-button-prev {
+    background: #074D93;
+    width: 40px;
+    height: 40px;
+    line-height: 20px;
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    overflow: hidden;
+    text-align: center;
+    left: 0;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 100%;
+    -webkit-transition: all .3s;
+    -o-transition: all .3s;
+    transition: all .3s;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: #fff;
+}
+div.swiper-button-next {
+    right:0;
+    left:auto;
+    padding-left:5px;
+}
+div.swiper-button-prev {
+}
+div.swiper-button-prev::before,
+div.swiper-button-next::before{
+    content:"";
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+div.swiper-button-next::before {
+    content: "\f054";
+    right: -10px;
+}
+div.swiper-button-prev::before {
+    content: "\f053";
+    left: -10px;
+}
+div.swiper-button-prev:hover,
+div.swiper-button-next:hover{
+    background-color: #074D93;
+    color: #fff;
+}
+@media only screen and (min-width: 1370px) {
+    .main-sw div.swiper-button-next {
+        right: -45px;
+    }
+    .main-sw div.swiper-button-prev{
+        left: -45px;
+    }
+}
+@media only screen and (max-width: 990px) {
+	.hbox1-content {
+		margin-bottom: 20px;
+	}
+	.hbox1-content label {
+		font-size: 16px;
+	}
+	.hbox1-content h2 {
+		font-size: 30px;
+	}
+	.hbox1-content h3 {
+		font-size: 18px;
+	}
+	.btn-hvg-white,
+	.btn-hvg {
+		height: 41px;
+		font-size: 15px;
+		padding: 0px 15px;
+	}
+/*	*/
+	.item-tk label {
+		font-size: 20px;
+	}
+	.item-tk img {
+		width: 30px;
+	}
+	.item-tk.item-tk1 {
+		left: 10px;
+	}
+
+	.item-dichvu-le {
+		padding: 20px;
+	}
+	.dv-content h2.title {
+		font-size: 22px;
+	}
+	.item-dichvu .desc {
+		font-size: 16px;
+	}
+	.dv-content {
+		margin-bottom: 20px;
+	}
+	.row-title h2 {
+		font-size: 22px;
+	}
+}
+@media only screen and (max-width: 767px) {
+	.gv-content h3 {
+		font-size: 18px;
+	}
+}

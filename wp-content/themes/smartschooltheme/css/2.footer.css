@@ -1,0 +1,253 @@
+.full-tuvan {
+	padding: 80px 0;
+	position: relative;
+}
+.full-tuvan::before {
+	content: "";
+	background-color: #0056AD;
+	opacity: .89;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+.full-tuvan .container {
+	z-index: 1;
+	position: relative;
+}
+.full-tuvan .line-tt{
+	color: #fff;
+}
+.form-tuvan textarea.wpcf7-form-control.wpcf7-textarea,
+.form-tuvan select.form-select,
+.form-tuvan input.wpcf7-form-control:not(.wpcf7-form-control.wpcf7-submit) {
+    color: #fff;
+	background-color: transparent;
+	border: 0;
+	border-radius: 0;
+	border-bottom: 1px solid #fff;
+}
+.form-tuvan select.form-select{
+	filter: invert(1) brightness(2);
+  color: #000;
+  border-color: #000;
+}
+.form-tuvan select.form-select:focus{
+	box-shadow: none;
+}
+.form-tuvan input.wpcf7-form-control::placeholder {
+	color: #fff;
+}
+.form-tuvan button {
+	padding: 0 20px;
+	height: 48px;
+	border-radius: 30px;
+	display: inline-block;
+	width: auto;
+	color: #fff;
+	font-size: 20px;
+	font-weight: 500;
+	border: 0;
+	background-color: #FFB800;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.form-tuvan button::before {
+	content: "";
+	background-image: url(images/mailto.png);
+	width: 26px;
+	height: 13px;
+	background-size: contain;
+	margin-right: 5px;
+	background-repeat: no-repeat;
+}
+
+/**/
+.full-footer {
+	position: relative;
+	padding: 60px 0 0;
+	margin: 0 auto 0;
+	overflow: hidden;
+	background-size: cover;
+	background-position: center bottom;
+	background-repeat: no-repeat;
+}
+.ft-logo img {
+/*	max-width: 150px;*/
+}
+
+.line-tt {
+  display: flex;
+  align-items: flex-start;
+}
+.line-tt .desc {
+  flex: 1;
+  padding-left: 20px;
+}
+.line-tt ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+  color: #fff;
+}
+.ft-title {
+  fz: ;
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 25px;
+}
+@media only screen and (min-width: 768px) {
+	.line-tt ul li {
+		width: 50%;
+		display: inline-block;
+	}
+}
+.line-tt p {
+  margin-bottom: 5px;
+}
+/**/
+.ft-content form p {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.ft-content form .wpcf7-form-control-wrap{
+	flex:1;
+}
+.ft-content form .wpcf7-form-control.wpcf7-submit {
+	background-color: #007BC1;
+	width: 100px;
+	margin-left: 10px;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+.ft-mxh a{
+	margin-right: 10px;
+}
+/**/
+.footer-bottom{
+	border-top: 1px solid rgba(255, 255, 255, 0.20);
+}
+.footer-box a,
+.footer-box p{
+	color: #fff;
+}
+
+@media only screen and (max-width: 991px) {
+	.footer-box h3{
+		font-size: 18px;
+		margin-bottom: 15px;
+		line-height: normal;
+	}
+	.full-footer {
+		padding: 40px 0 0;
+	}
+	.footer-box .menu li {
+		margin-bottom: 10px;
+		font-size: 14px;
+	}
+	.line-tt img {
+		width: 20px;
+	}
+	.line-tt ul li {
+		margin-bottom: 5px;
+	}
+	.line-tt .desc {
+		padding-left: 10px;
+	}
+	.footer-box {
+		margin-bottom: 20px;
+	}
+}
+@media only screen and (max-width: 900px) {
+	.full-tuvan {
+		padding: 30px 0;
+		position: relative;
+	}
+	.form-tuvan button {
+		padding: 0 10px;
+		height: 40px;
+		font-size: 16px;
+	}
+}
+@media only screen and (max-width: 800px) {
+	.full-footer .ft_bg {
+		width: 50%;
+	}
+	.inner-footer .col-mb{
+		width: 50%;
+	}
+	.full-footer .inner-footer .col-ft1{
+		width: 100%;
+	}
+	.ft_mxh {
+		margin-bottom: 20px;
+	}
+	.image-ft {
+		margin-bottom: 20px;
+	}
+	.image-ft img{
+		max-width: 80px;
+	}
+}
+@media only screen and (max-width: 768px) {
+	.footer-box-3 {
+		clear: both;
+	}
+	.footer-bottom {
+		padding: 5px 0;
+	}
+	.footer-box h2 {
+		font-size: 14px;
+		margin-top: 10px;
+		margin-bottom: 10px;
+	}
+	.ft_logo img {
+		max-width: 150px;
+	}
+	.footer-box-1 .ft-tt .line {
+		margin-bottom: 14px;
+	}
+
+}
+@media only screen and (max-width: 600px) {
+	.full-footer .lineSlide {
+		top: -5px;
+	}
+	.full-footer .col-mb{
+		width: 100%;
+	}
+	.siteft-logo{
+		max-width: 200px;
+	}
+	.ft-logo-wrap {
+		display: inline-block;
+	}
+	/**/
+	.main-call {
+		justify-content: center;
+	}
+	.ft-logo {
+		margin: 10px auto;
+	}
+	.full-footer {
+		padding: 20px 0 10px;
+	}
+	.footer-box-3 .footer-content {
+		margin-bottom: 15px;
+	}
+	.footer-bottom {
+		font-size: 12px;
+	}
+	/**/
+	.footer-box{
+		width: 100% !important;
+	}
+	.ft_mxh_title, .ft_copyright {
+		margin: 10px 0;
+	}
+}

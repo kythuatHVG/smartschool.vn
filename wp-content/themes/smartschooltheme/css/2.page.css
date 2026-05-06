@@ -1,0 +1,249 @@
+.wpcf7 label em{
+	color: #FF0000;
+}
+.wpcf7 br {
+	display: none;
+}
+.wpcf7 label {
+	font-size: 16px;
+	line-height: 16px;
+	display: block;
+/*	margin-bottom: 32px;*/
+	position: relative;
+	color: #344054;
+}
+.wpcf7-form-control-wrap {
+	position: relative;
+	display: block;
+	margin-top: 8px;
+}
+input.wpcf7-form-control, .wpcf7-form-control.wpcf7-textarea, .wpcf7-form-control.wpcf7-text {
+	background: #fff;
+	border: 1px solid #D0D5DD;
+	border-radius: 8px;
+	padding: 10px;
+	color: rgba(0, 0, 0, 0.4);
+	width: 100%;
+	height: 100px;
+	line-height: 1.5;
+}
+.wpcf7-form-control.wpcf7-submit {
+	background-color: #2854AB;
+	color: #fff;
+	margin-top: 10px;
+	border-color: #2854AB;
+}
+.lh_form_code .wpcf7-form-control.wpcf7-textarea{
+	height: 48px;
+}
+input.wpcf7-form-control,
+.wpcf7-form-control.wpcf7-text{
+	height: 48px;
+	width: 100%;
+}
+.wpcf7-form textarea:focus-visible {
+	border-color: #E05523;
+	outline: unset;
+}
+.lh_form_code textarea:hover,
+.lh_form_code textarea:focus,
+.lh_form_code input:hover,
+.lh_form_code input:focus{
+	background-color: #fff;
+	border-color: #E05523 !important;
+}
+.lh_form_code .wpcf7-form-control.wpcf7-text{
+}
+.wpcf7-not-valid-tip {
+	position: absolute;
+}
+.wpcf7-form-control.wpcf7-textarea:focus::placeholder, 
+.wpcf7-form-control:focus::placeholder {
+  color: transparent;
+}
+
+.wpcf7-form .button {
+	background: #E05523;
+	border: 1px solid transparent;
+	border-radius: 8px;
+	height: 48px;
+	color: #fff;
+	font-size: 16px;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	font-weight: 600;
+	box-shadow: 6px 6px 16px 0px rgba(0, 0, 0, 0.16);
+}
+/*about*/
+.about-box1 {
+	background-color: #E1F0FF;
+}
+.about-box1 .title {
+	font-size: 32px;
+	color: #0F0F0F;
+	font-weight: 700;
+	line-height: 1.2;
+}
+.about-box1 .title b{
+	background-color: #074D93;
+	color: #fff;
+	padding: 5px 16px;
+  border-radius: 12px;
+}
+.about-box1 .desc{
+	color: #074D93;
+}
+.about-box1 .desc li{
+	margin-bottom: 12px;
+}
+/**/
+.manin-abbox2 {
+  padding: 50px 40px;
+  background-color: #F3F9FF;
+  box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  color: #074D93;
+}
+.about-box2-wrap{
+	padding: 100px 0 80px;
+}
+.manin-abbox2 .title {
+  color: #074D93;
+  font-weight: 700;
+  font-size: 32px;
+}
+.manin-abbox2 .banner {
+	display: block;
+	border-radius: 20px;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%,-50%);
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.28);
+}
+.ab-item-tk {
+  background-color: #E6F0FF;
+  padding: 30px;
+  border-radius: 10px;
+}
+.ab-item-tk .num {
+  font-size: 36px;
+  font-weight: bold;
+  color: #074D93;
+}
+/**/
+.about-box4{
+	background-color: #F1F8FF;
+}
+.manin-abbox4 .title {
+	font-size: 32px;
+	color: #074D93;
+	font-weight: bold;
+}
+.manin-abbox4 h3.sub-title {
+	font-size: 20px;
+	color: #074D93;
+}
+.manin-abbox4 h3.sub-title span{
+	color: #FFB800;
+}
+.manin-abbox4 {
+	color: #0F0F0F;
+}
+.manin-abbox4 .desc li{
+	margin-bottom: 15px;
+}
+.manin-abbox4 .btn{
+	background-color: #074D93;
+}
+
+/**/
+.modal-hvg .modal-content {
+	padding: 20px 25px;
+	border-radius: 20px;
+}
+.modal-hvg h3 {
+	color: #004AB4;
+	font-size: 30px;
+}
+.modal-hvg input.wpcf7-form-control, 
+.modal-hvg .wpcf7-form-control.wpcf7-text {
+	background-color: transparent;
+	border-radius: 12px;
+	border: 1px solid #C0C0C0;
+}
+.modal-hvg input.wpcf7-form-control.wpcf7-submit{
+	background-color: #004AB4;
+	border-radius: 40px;
+	color: #fff;
+}
+.wpcf7-spinner {
+	position: absolute;
+}
+/**/
+.form-check,
+.form-check-label {
+	cursor: pointer;
+}
+.list-page-khoahoc{
+	min-height: 500px;
+}
+@media only screen and (min-width: 992px) {
+	.manin-abbox4 .content-box{
+		margin-right: -28px;
+	}
+
+}
+@media only screen and (max-width: 990px) {
+	.about-box1 .title {
+		font-size: 18px;
+	}
+	input.wpcf7-form-control, .wpcf7-form-control.wpcf7-text {
+		height: 42px;
+	}
+	.about-box1 .title {
+		font-size: 22px;
+	}
+	.about-box2-wrap {
+		padding: 0;
+	}
+	.manin-abbox2 .banner {
+		position: unset;
+		transform: none;
+		margin: 20px 0;
+	}
+	.manin-abbox2 {
+		padding: 30px 20px;
+	}
+	.manin-abbox2 .title {
+		font-size: 22px;
+	}
+	.manin-abbox2 .title img {
+		width: 35px;
+	}
+	.ab-item-tk {
+		padding: 20px;
+		margin: 0 0 15px;
+	}
+	.ab-item-tk .num {
+		font-size: 31px;
+	}
+	.manin-abbox4 .title {
+		font-size: 22px;
+	}
+	.manin-abbox4 h3.sub-title {
+		font-size: 18px;
+	}
+}
+@media only screen and (max-width: 767px) {
+	.about-box1 .title {
+		font-size: 18px;
+	}
+}
+
+.wpcf7-checkbox .wpcf7-list-item {
+	display: block !important;
+	margin-bottom: 10px !important;
+	cursor: pointer;
+}
